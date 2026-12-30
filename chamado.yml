@@ -1,0 +1,9 @@
+id: 8
+titulo: Saldo não bate depois de transferências ao mesmo tempo
+descricao-curta: Operações simultâneas deixam saldos e extratos inconsistentes.
+tipo: BUG
+nivel: DIFICIL
+tags: [concorrencia, transacoes, jpa]
+java: 25
+tempo-estimado-horas: 6
+empresa: Cofrinho
